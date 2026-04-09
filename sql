@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS school_web CHARACTER SET utf8mb4 COLLATE utf8mb4_czech_ci;
+USE school_web;
+
+CREATE TABLE kontakty (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    jmeno VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    zprava TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
